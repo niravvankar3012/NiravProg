@@ -9,7 +9,7 @@ public class Fibonacci {
     public static void main(String[] args) {
         int n = 10;
         int result = findFibonacci(n);
-        System.out.println( n + result);
+        System.out.println(result);
     }
 
     public static int findFibonacci(int n) {

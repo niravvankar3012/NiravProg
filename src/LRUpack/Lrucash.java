@@ -1,6 +1,6 @@
 package LRUpack;
 
-import DoublyLinkedList.DoublyLinkedList;
+import  DoublyLinkedList.DoublyLinkedList;
 
 import java.util.HashMap;
 import java.util.LinkedList;
